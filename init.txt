@@ -1,0 +1,14 @@
+# Check your Python version (need 3.11+)
+python --version
+
+# Install uv (modern Python package manager — replaces pip + venv)
+curl -Lsf https://astral.sh/uv/install.sh | sh
+
+# Verify
+uv --version
+
+# Install Blender 4.1 (pin this version per README)
+# On Ubuntu/Debian:
+sudo snap install blender --channel=4.1/stable --classic
+# On Mac:
+brew install --cask blender
